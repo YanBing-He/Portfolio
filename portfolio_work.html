@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YanBing He | Works</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=La+Belle+Aurore&display=swap" rel="stylesheet">
+
+    <!-- external css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar Menu Toggle -->
+    <input type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu">
+
+    <!-- Header & Navigation -->
+    <header class="site-header">
+        <label for="menu-toggle" class="logo">
+            <img src="images/logo.svg" alt="Open menu">
+        </label>
+
+        <nav class="navigation">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="portfolio_work.html" class="active" aria-current="page">WORKS</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <!-- Mobile Hamburger Menu -->
+        <label for="menu-toggle" class="hamburger" aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </header>
+
+    <!-- Sidebar Navigation -->
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+    <aside class="sidebar">
+
+        <label for="menu-toggle" class="logo">
+            <img src="images/logo.svg" alt="Close menu">
+        </label>
+
+        <nav class="navigation sidebar-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="portfolio_work.html" class="active" aria-current="page">WORKS</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+
+    </aside>
+
+    <!-- Works Page 1 -->
+    <main class="works-page">
+
+        <!-- Works Introduction -->
+        <section class="works-intro">
+
+            <h1 class="signature">My Projects</h1>
+            <!-- Project Categories -->
+            <div class="project-categories">
+
+                <a href="#brand-design">
+                    Brand<br>Design
+                </a>
+
+                <a href="#editorial-design">
+                    Editorial<br>Design
+                </a>
+
+                <a href="#poster-design">
+                    Poster<br>Design
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Brand Design Section -->
+        <section class="project-section" id="brand-design">
+
+            <h2 class="category-title">BRAND<br>DESIGN</h2>
+            <!-- KidLoop Project -->
+            <article class="project">
+
+                <!-- Project Image Slider -->
+                <div class="project-slider">
+
+                    <!-- Slider Controls -->
+                    <input type="radio" name="kidloop-slider" id="kidloop-1" checked>
+                    <input type="radio" name="kidloop-slider" id="kidloop-2">
+                    <input type="radio" name="kidloop-slider" id="kidloop-3">
+                    <input type="radio" name="kidloop-slider" id="kidloop-4">
+                    <div class="project-main-image">
+
+                        <!-- Image 1 -->
+                        <div class="slide" id="kidloop-slide-1">
+                            <label for="kidloop-4" class="prev">&lt;</label>
+                            <label for="kidloop-large-1" class="lightbox-trigger">
+                                <img src="images/KIDLOOP/signage.jpg" alt="KidLoop Signage">
+                            </label>
+                            <label for="kidloop-2" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 2 -->
+                        <div class="slide" id="kidloop-slide-2">
+                            <label for="kidloop-1" class="prev">&lt;</label>
+                            <label for="kidloop-large-2" class="lightbox-trigger">
+                                <img src="images/KIDLOOP/tote-bag.png" alt="KidLoop Tote Bag">
+                            </label>
+                            <label for="kidloop-3" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 3 -->
+                        <div class="slide" id="kidloop-slide-3">
+                            <label for="kidloop-2" class="prev">&lt;</label>
+                            <label for="kidloop-large-3" class="lightbox-trigger">
+                                <img src="images/KIDLOOP/hanger.png" alt="KidLoop Clothes Hanger">
+                            </label>
+                            <label for="kidloop-4" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 4 -->
+                        <div class="slide" id="kidloop-slide-4">
+                            <label for="kidloop-3" class="prev">&lt;</label>
+                            <label for="kidloop-large-4" class="lightbox-trigger">
+                                <img src="images/KIDLOOP/tag.png" alt="KidLoop Clothing Tag">
+                            </label>
+                            <label for="kidloop-1" class="next">&gt;</label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Image Lightbox 1 -->
+                <input type="checkbox" class="lightbox-toggle" id="kidloop-large-1">
+                <div class="lightbox">
+                    <label for="kidloop-large-1" class="lightbox-close">&times;</label>
+                    <img src="images/KIDLOOP/signage.jpg" alt="KidLoop Signage">
+                </div>
+
+                <!-- Image Lightbox 2 -->
+                <input type="checkbox" class="lightbox-toggle" id="kidloop-large-2">
+                <div class="lightbox">
+                    <label for="kidloop-large-2" class="lightbox-close">&times;</label>
+                    <img src="images/KIDLOOP/tote-bag.png" alt="KidLoop Tote Bag">
+                </div>
+
+                <!-- Image Lightbox 3 -->
+                <input type="checkbox" class="lightbox-toggle" id="kidloop-large-3">
+                <div class="lightbox">
+                    <label for="kidloop-large-3" class="lightbox-close">&times;</label>
+                    <img src="images/KIDLOOP/hanger.png" alt="KidLoop Clothes Hanger">
+                </div>
+
+                <!-- Image Lightbox 4 -->
+                <input type="checkbox" class="lightbox-toggle" id="kidloop-large-4">
+                <div class="lightbox">
+                    <label for="kidloop-large-4" class="lightbox-close">&times;</label>
+                    <img src="images/KIDLOOP/tag.png" alt="KidLoop Clothing Tag">
+                </div>
+
+                <!-- Project Description -->
+                <div class="project-description">
+
+                    <h3>“KidLoop”</h3>
+                    <h4>Brand Logo Design</h4>
+                    <p>A playful brand identity designed for a second-hand children's clothing store. <br> I used bright colours, playful shapes, and rounded typography to express childhood happiness and the idea of reuse.</p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- Editorial Design Section -->
+        <section class="project-section" id="editorial-design">
+
+            <h2 class="category-title">EDITORIAL<br>DESIGN</h2>
+
+            <article class="project">
+
+                <!-- Project Image Slider -->
+                <div class="project-slider">
+
+                    <!-- Slider Controls -->
+                    <input type="radio" name="editorial-slider" id="editorial-1" checked>
+                    <input type="radio" name="editorial-slider" id="editorial-2">
+                    <input type="radio" name="editorial-slider" id="editorial-3">
+                    <input type="radio" name="editorial-slider" id="editorial-4">
+
+                    <div class="project-main-image">
+
+                        <!-- Page 1 and 2 -->
+                        <div class="slide" id="editorial-slide-1">
+                            <label for="editorial-4" class="prev">&lt;</label>
+                            <label for="editorial-large-1" class="lightbox-trigger">
+                                <img src="images/Editorial/Pg1-2.jpg" alt="Editorial Pages 1-2">
+                            </label>
+                            <label for="editorial-2" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Page 3 and 4 -->
+                        <div class="slide" id="editorial-slide-2">
+                            <label for="editorial-1" class="prev">&lt;</label>
+                            <label for="editorial-large-2" class="lightbox-trigger">
+                                <img src="images/Editorial/Pg3-4.jpg" alt="Editorial Pages 3-4">
+                            </label>
+                            <label for="editorial-3" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Page 5 and 6 -->
+                        <div class="slide" id="editorial-slide-3">
+                            <label for="editorial-2" class="prev">&lt;</label>
+                            <label for="editorial-large-3" class="lightbox-trigger">
+                                <img src="images/Editorial/Pg5-6.jpg" alt="Editorial Pages 5-6">
+                            </label>
+                            <label for="editorial-4" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Page 7 and 8 -->
+                        <div class="slide" id="editorial-slide-4">
+                            <label for="editorial-3" class="prev">&lt;</label>
+                            <label for="editorial-large-4" class="lightbox-trigger">
+                                <img src="images/Editorial/Pg7-8.jpg" alt="Editorial Pages 7-8">
+                            </label>
+                            <label for="editorial-1" class="next">&gt;</label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Image Lightbox -->
+                <input type="checkbox" class="lightbox-toggle" id="editorial-large-1">
+                <div class="lightbox">
+                    <label for="editorial-large-1" class="lightbox-close">&times;</label>
+                    <img src="images/Editorial/Pg1-2.jpg" alt="Editorial Pages 1-2">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="editorial-large-2">
+                <div class="lightbox">
+                    <label for="editorial-large-2" class="lightbox-close">&times;</label>
+                    <img src="images/Editorial/Pg3-4.jpg" alt="Editorial Pages 3-4">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="editorial-large-3">
+                <div class="lightbox">
+                    <label for="editorial-large-3" class="lightbox-close">&times;</label>
+                    <img src="images/Editorial/Pg5-6.jpg" alt="Editorial Pages 5-6">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="editorial-large-4">
+                <div class="lightbox">
+                    <label for="editorial-large-4" class="lightbox-close">&times;</label>
+                    <img src="images/Editorial/Pg7-8.jpg" alt="Editorial Pages 7-8">
+                </div>
+
+                <!-- Project Description -->
+                <div class="project-description">
+
+                    <h3>“I'm a Hater”</h3>
+                    <h4>Editorial Design</h4>
+                    <p>For this editorial project, I wanted the layout to match the critical tone of the article. I experimented with bold typography, black-and-yellow contrast, and different ways of arranging text. I also wanted to make each spread visually interesting without making the article difficult to read.</p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+
+        <!-- Poster Design Section -->
+        <section class="project-section" id="poster-design">
+
+            <h2 class="category-title">POSTER<br>DESIGN</h2>
+
+            <!-- CIAS Project -->
+            <article class="project">
+
+                <!-- Project Image Slider -->
+                <div class="project-slider">
+
+                    <!-- Slider Controls -->
+                    <input type="radio" name="cias-slider" id="cias-1" checked>
+                    <input type="radio" name="cias-slider" id="cias-2">
+                    <input type="radio" name="cias-slider" id="cias-3">
+                    <input type="radio" name="cias-slider" id="cias-4">
+
+                    <div class="project-main-image">
+
+                        <!-- Image 1 -->
+                        <div class="slide" id="cias-slide-1">
+                            <label for="cias-4" class="prev">&lt;</label>
+                            <label for="cias-large-1" class="lightbox-trigger">
+                                <img src="images/CIAS/3CIASposters.jpg" alt="CIAS Poster Series">
+                            </label>
+                            <label for="cias-2" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 2 -->
+                        <div class="slide" id="cias-slide-2">
+                            <label for="cias-1" class="prev">&lt;</label>
+                            <label for="cias-large-2" class="lightbox-trigger">
+                                <img src="images/CIAS/poster1.jpg" alt="CIAS Poster 1">
+                            </label>
+                            <label for="cias-3" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 3 -->
+                        <div class="slide" id="cias-slide-3">
+                            <label for="cias-2" class="prev">&lt;</label>
+                            <label for="cias-large-3" class="lightbox-trigger">
+                                <img src="images/CIAS/poster2.jpg" alt="CIAS Poster 2">
+                            </label>
+                            <label for="cias-4" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 4 -->
+                        <div class="slide" id="cias-slide-4">
+                            <label for="cias-3" class="prev">&lt;</label>
+                            <label for="cias-large-4" class="lightbox-trigger">
+                                <img src="images/CIAS/poster3.jpg" alt="CIAS Poster 3">
+                            </label>
+                            <label for="cias-1" class="next">&gt;</label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Image Lightbox -->
+                <input type="checkbox" class="lightbox-toggle" id="cias-large-1">
+                <div class="lightbox">
+                    <label for="cias-large-1" class="lightbox-close">&times;</label>
+                    <img src="images/CIAS/3CIASposters.jpg" alt="CIAS Poster Series">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="cias-large-2">
+                <div class="lightbox">
+                    <label for="cias-large-2" class="lightbox-close">&times;</label>
+                    <img src="images/CIAS/poster1.jpg" alt="CIAS Poster 1">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="cias-large-3">
+                <div class="lightbox">
+                    <label for="cias-large-3" class="lightbox-close">&times;</label>
+                    <img src="images/CIAS/poster2.jpg" alt="CIAS Poster 2">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="cias-large-4">
+                <div class="lightbox">
+                    <label for="cias-large-4" class="lightbox-close">&times;</label>
+                    <img src="images/CIAS/poster3.jpg" alt="CIAS Poster 3">
+                </div>
+
+
+                <!-- Project Description -->
+                <div class="project-description">
+
+                    <h3>“Canadian International Air Show”</h3>
+                    <h4>Typography Poster Series</h4>
+                    <p>For this poster series, I wanted to present the Canadian International Air Show from a different perspective by imagining my cat as a pilot. I combined my own sky photographs, playful illustrations, and experimental typography to express the sound, speed, and excitement of flight. My goal was to make the air show look fun and exciting while catching the audience's attention.</p>
+
+                </div>
+
+            </article>
+
+            <!-- Section Divide -->
+            <div class="project-divider"></div>
+
+            <!-- Grey Poupon Project -->
+            <article class="project">
+
+                <!-- Project Image Slider -->
+                <div class="project-slider">
+
+                    <!-- Slider Controls -->
+                    <input type="radio" name="food-slider" id="food-1" checked>
+                    <input type="radio" name="food-slider" id="food-2">
+                    <input type="radio" name="food-slider" id="food-3">
+                    <input type="radio" name="food-slider" id="food-4">
+                    <input type="radio" name="food-slider" id="food-5">
+                    <div class="project-main-image">
+
+                        <!-- Image 1 -->
+                        <div class="slide" id="food-slide-1">
+                            <label for="food-5" class="prev">&lt;</label>
+                            <label for="food-large-1" class="lightbox-trigger">
+                                <img src="images/Food Standards/The 111.jpg" alt="Grey Poupon Campaign">
+                            </label>
+                            <label for="food-2" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 2 -->
+                        <div class="slide" id="food-slide-2">
+                            <label for="food-1" class="prev">&lt;</label>
+                            <label for="food-large-2" class="lightbox-trigger">
+                                <img src="images/Food Standards/The three.jpg" alt="Grey Poupon Poster Series">
+                            </label>
+                            <label for="food-3" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 3 -->
+                        <div class="slide" id="food-slide-3">
+                            <label for="food-2" class="prev">&lt;</label>
+                            <label for="food-large-3" class="lightbox-trigger">
+                                <img src="images/Food Standards/The chicken.jpg" alt="Grey Poupon Chicken Poster">
+                            </label>
+                            <label for="food-4" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 4 -->
+                        <div class="slide" id="food-slide-4">
+                            <label for="food-3" class="prev">&lt;</label>
+                            <label for="food-large-4" class="lightbox-trigger">
+                                <img src="images/Food Standards/The Cow.jpg" alt="Grey Poupon Cow Poster">
+                            </label>
+                            <label for="food-5" class="next">&gt;</label>
+                        </div>
+
+                        <!-- Image 5 -->
+                        <div class="slide" id="food-slide-5">
+                            <label for="food-4" class="prev">&lt;</label>
+                            <label for="food-large-5" class="lightbox-trigger">
+                                <img src="images/Food Standards/The sheep.jpg" alt="Grey Poupon Sheep Poster">
+                            </label>
+                            <label for="food-1" class="next">&gt;</label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Image Lightbox -->
+                <input type="checkbox" class="lightbox-toggle" id="food-large-1">
+                <div class="lightbox">
+                    <label for="food-large-1" class="lightbox-close">&times;</label>
+                    <img src="images/Food Standards/The 111.jpg" alt="Grey Poupon Campaign">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="food-large-2">
+                <div class="lightbox">
+                    <label for="food-large-2" class="lightbox-close">&times;</label>
+                    <img src="images/Food Standards/The three.jpg" alt="Grey Poupon Poster Series">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="food-large-3">
+                <div class="lightbox">
+                    <label for="food-large-3" class="lightbox-close">&times;</label>
+                    <img src="images/Food Standards/The chicken.jpg" alt="Grey Poupon Chicken Poster">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="food-large-4">
+                <div class="lightbox">
+                    <label for="food-large-4" class="lightbox-close">&times;</label>
+                    <img src="images/Food Standards/The Cow.jpg" alt="Grey Poupon Cow Poster">
+                </div>
+
+                <input type="checkbox" class="lightbox-toggle" id="food-large-5">
+                <div class="lightbox">
+                    <label for="food-large-5" class="lightbox-close">&times;</label>
+                    <img src="images/Food Standards/The sheep.jpg" alt="Grey Poupon Sheep Poster">
+                </div>
+
+                <!-- Project Description -->
+                <div class="project-description">
+                    <h3>“Even Your Food Has Standards”</h3>
+                    <h4>Advertising Campaign</h4>
+                    <p>For this campaign, we wanted to show why Grey Poupon is different from regular mustard through the food's point of view. While keeping its luxury brand identity, we used humour to make it more appealing to a younger audience. We imagined that even animals might have their own standards when it comes to the quality of their meals. <br>So, if animals have their own standards for food, why shouldn't we? Through this campaign, we wanted to show that enjoying luxury doesn't have to be expensive. Sometimes, choosing a better ingredient is all we need to make our everyday meals feel more special.</p>
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <p class="copyright">
+            &copy; 2026 YanBing He
+        </p>
+
+        <div class="footer-social">
+
+            <a href="mailto:Camilleohoho@gmail.com">
+                <img src="images/email.svg" alt="Email">
+            </a>
+
+            <a href="https://www.linkedin.com/in/yanbing-he-0427063b8/" target="_blank" rel="noopener noreferrer">
+                <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+
+        </div>
+
+        <a href="#" class="back-to-top">
+            Back to top ↑
+        </a>
+
+    </footer>
+
+</body>
+
+</html>
